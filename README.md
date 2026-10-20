@@ -71,3 +71,12 @@ TinyGo Keeb Tour 2025で、頒布されたマイクロパッド[zero-kb02](https
 * ソースコード  
 	* Fullset go version [./BABEL/TinyGo/main.go](./BABEL/TinyGo/main.go)  
 	* tinygo version [./BABEL/FullsetGo/main.go](./BABEL/FullsetGo/main.go)  
+
+### ナイトライダーのあれ (Anamorphic Equalizer by Bubble Sort)
+
+「ナイトライダーのあれ」を多連装フルカラーシリアル制御LEDで再現するために、バブルソート（Bubble Sort）を応用してみました。
+
+D:\MyGithub\Zero-kb02-examples\AnamorphicEqualizerBUBsort\README.md
+
+* 解説 [./AnamorphicEqualizerBUBsort\README.md](./AnamorphicEqualizerBUBsort\README.md)  
+* ソースコード [./AnamorphicEqualizerBUBsort/main.go](./AnamorphicEqualizerBUBsort/main.go)  
