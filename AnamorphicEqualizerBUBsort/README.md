@@ -2,11 +2,19 @@
 
 「ナイトライダーのあれ」を多連装フルカラーシリアル制御LEDで再現するために、バブルソート（Bubble Sort）を応用してみました。
 
+手近に、直線上に配置された多連装フルカラーシリアル制御LEDが無かったので、WS2812Bを内蔵したマイクロパッド [zero-kb02](https://github.com/sago35/tinygo_keeb_workshop_2024/blob/main/buildguide.md) で検証しました。  
+
+![./images/AnamorphicEqualizer.gif](./images/AnamorphicEqualizer.gif)
+
+**ナイトライダーのあれ** とは？
+
+	アメリカで1982年から1986年に放送された特撮カーアクションドラマに登場するナイト2000（正式名称：Knight Industries Two Thousand）、通称K.I.T.T.（キット）というスポーツカーのフロントバンパーの先端には左右に流れるように点灯する赤いランプが搭載されていました。  
+	この装置の正式名称はフロント・スキャナー（アナモルフィック・イコライザー / Anamorphic Equalizer）だそうです。
 
 ## ソースコードの修正
 
-このソースコードは、Zero-kb02に合わせて、コーディングしています。
-必要があれば、使用するハードに合わせて、ソースコードを修正をして下さい。  
+このソースコードは、マイクロパッド [zero-kb02](https://github.com/sago35/tinygo_keeb_workshop_2024/blob/main/buildguide.md) に合わせて、コーディングしています。
+必要があれば、使用するハードに合わせて、ソースコード [main.go](./main.go) を修正をして下さい。  
 
 
 * 多連装フルカラーRGB LEDデバイスが接続されているGPIOに合わせる。
