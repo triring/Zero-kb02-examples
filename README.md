@@ -78,5 +78,18 @@ TinyGo Keeb Tour 2025で、頒布されたマイクロパッド[zero-kb02](https
 
 D:\MyGithub\Zero-kb02-examples\AnamorphicEqualizerBUBsort\README.md
 
-* 解説 [./AnamorphicEqualizerBUBsort\README.md](./AnamorphicEqualizerBUBsort\README.md)  
+* 解説 [./AnamorphicEqualizerBUBsort/README.md](./AnamorphicEqualizerBUBsort\README.md)  
 * ソースコード [./AnamorphicEqualizerBUBsort/main.go](./AnamorphicEqualizerBUBsort/main.go)  
+
+### XmasSong
+
+キーボードをクリスマスの定番カラーである赤・緑・白で点滅させます。
+
+* 赤: キリストの血、愛、寛大さ、サンタクロースの色。
+* 緑: 永遠の命、希望、力強さ（常緑樹のモミの木やヒイラギ）。
+* 白: 純潔、潔白、平和、雪、新しい始まり。
+
+追加で AMラジオからBGMが鳴るようにしました。
+
+* 解説 [./XmasSong/README.md](./XmasSong/README.md)  
+* ソースコード [./XmasSong/main.go](./XmasSong/main.go)  
