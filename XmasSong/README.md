@@ -1,11 +1,11 @@
-x`x# XmasSong
+# XmasSong
 
 <!-- pandoc -f markdown -t html5 README.md -s --embed-resources --standalone -c github-markdown.css -o README.html
  -->
 
-![動作画面](./photo/DSCN1616_800x600.jpg)
+![動作画面](./images/DSCN1616_800x600.jpg)
 
-キーパッドZero-kb02のLEDをクリスマスの定番カラーである赤・緑・白で点滅させます。  
+マイクロパッド [zero-kb02](https://github.com/sago35/tinygo_keeb_workshop_2024/blob/main/buildguide.md) のLEDをクリスマスの定番カラーである赤・緑・白で点滅させます。  
 また、BGMとして、AMラジオからクリスマスソングが流れます。  
 
 ## ハードの追加
